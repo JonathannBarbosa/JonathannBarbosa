@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/intro.gif" width="880" alt="Jonathan Barbosa Azevedo, Engenheiro Full Stack, Mobile e IA. Animação com a logo do Florza em cinza; um celular com app para Aplicativos nas lojas; um painel com métricas para Sistemas em produção; e, para Agentes no negócio, um exemplo de chamada MCP do Claude a um servidor MCP e a um sistema interno somente leitura.">
+<img src="assets/intro.gif" width="880" alt="Jonathan Barbosa Azevedo, Engenheiro Full Stack, Mobile e IA. Animação com a logo do Florza em cinza; um celular no estilo iPhone com um app e os selos da App Store e do Google Play para Aplicativos nas lojas; um painel com métricas para Sistemas em produção; e, para Agentes no negócio, um exemplo de chamada MCP do Claude a um servidor MCP e a um sistema interno somente leitura.">
 
 **Engenheiro Full Stack, Mobile e IA**
 Ponta Grossa, Paraná, Brasil
