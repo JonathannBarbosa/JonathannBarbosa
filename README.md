@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/intro.gif" width="880" alt="Jonathan Barbosa Azevedo, Engenheiro Full Stack, Mobile e IA. Animação com a logo do Florza em cinza, as frases Aplicativos nas lojas, Sistemas em produção e Agentes no negócio, e um exemplo de chamada MCP do Claude ao servidor e ao painel.">
+<img src="assets/intro.gif" width="880" alt="Jonathan Barbosa Azevedo, Engenheiro Full Stack, Mobile e IA. Animação com a logo do Florza em cinza; um celular com app para Aplicativos nas lojas; um painel com métricas para Sistemas em produção; e, para Agentes no negócio, um exemplo de chamada MCP do Claude a um servidor MCP e a um sistema interno somente leitura.">
 
 **Engenheiro Full Stack, Mobile e IA**
 Ponta Grossa, Paraná, Brasil
@@ -15,7 +15,7 @@ Ponta Grossa, Paraná, Brasil
 
 ## Sobre
 
-Desenvolvo aplicativos mobile em React Native, sistemas full stack e agentes de IA. Tenho apps publicados na App Store e no Google Play e construí o servidor MCP que conecta o Claude ao painel interno da Inbix, com acesso somente leitura. Atuo na Inbix e na Uspectro.
+Desenvolvo aplicativos mobile em React Native, sistemas full stack e agentes de IA. Tenho apps publicados na App Store e no Google Play e construí um servidor MCP que conecta o Claude a um sistema interno, com acesso somente leitura. Atuo na Uspectro.
 
 ## Stack
 
